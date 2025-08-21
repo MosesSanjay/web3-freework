@@ -1,0 +1,52 @@
+body {
+  background-color: deepskyblue;
+}
+
+img {
+  width: 200px;
+  border-radius: 50px;
+  margin-left: 350px;
+  position: relative;
+  top: 200px;
+}
+
+.container {
+  background-color: black;
+  width: 500px;
+  height: 275px;
+  margin-left: 565px;
+  position: absolute;
+  top: 202px;
+  bottom: px;
+  border-radius: 50px;
+}
+
+h3,
+p {
+  color: aliceblue;
+  padding-left: 40px;
+}
+
+h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  padding-top: -20px;
+  position: relative;
+  top: 30px;
+}
+
+.star {
+  font-size: 30px;
+  position: absolute;
+  top: -20px;
+}
+
+.manager {
+  font-size: 25px;
+  color: darkgrey;
+}
+
+.text {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
